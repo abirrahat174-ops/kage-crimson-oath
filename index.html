@@ -168,11 +168,11 @@ const dodgeTrail=new THREE.Mesh(new THREE.CapsuleGeometry(.32,.95,4,8),trailMat)
 // Light-attack slash: a short crimson arc in front of Kage.
 // Keep the slash slightly toward the camera so it stays visible from the default view.
 const slashCurve=new THREE.CatmullRomCurve3([
- new THREE.Vector3(.98,1.28,.48),
- new THREE.Vector3(.86,1.62,.62),
- new THREE.Vector3(.24,1.92,.68),
- new THREE.Vector3(-.48,1.72,.62),
- new THREE.Vector3(-.88,1.34,.48)
+ new THREE.Vector3(.98,1.28,-.48),
+ new THREE.Vector3(.86,1.62,-.62),
+ new THREE.Vector3(.24,1.92,-.68),
+ new THREE.Vector3(-.48,1.72,-.62),
+ new THREE.Vector3(-.88,1.34,-.48)
 ]);
 const slashMat=new THREE.MeshBasicMaterial({
  color:0xff2448,transparent:true,opacity:0,blending:THREE.AdditiveBlending,
